@@ -1,0 +1,64 @@
+header{
+    background-color: #ff1493;
+    padding-top: 30px;
+   
+}
+header, h1{
+    /* Esta regra foi dividida. Estilos gerais do header permanecem. */
+    font-family: "Caveat", cursive;
+    color: aliceblue;
+    padding: 10px;
+    text-align: center;
+}
+header h1 {
+    font-size: 3.5em; /* Aumenta o tamanho da fonte */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+body {
+    background-color: #b1afaf9c;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0; 
+}
+
+main {
+    flex: 1;
+}
+
+h2 {
+    color: #c71585; /* MediumVioletRed */
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Sobrescreve a cor verde padrão do .btn-success do Bootstrap */
+.btn-success {
+    background-color: #ff69b4; /* HotPink */
+    border-color: #ff69b4;
+}
+
+.btn-success:hover {
+    background-color: #ff1493; /* DeepPink */
+    border-color: #ff1493;
+}
+
+/* Muda a cor do "brilho" ao focar nos campos do formulário */
+.form-control:focus {
+    border-color: #ff85c1;
+    box-shadow: 0 0 0 0.25rem rgba(255, 105, 180, 0.5);
+}
+
+/* Muda a cor do switch quando está ativado */
+.form-check-input:checked {
+    background-color: #ff69b4;
+    border-color: #ff69b4;
+}
+footer{
+    background-color:#ff1493;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    color: aliceblue;
+    
+}
